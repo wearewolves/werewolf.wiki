@@ -18,3 +18,5 @@
 * 호환성 개선
 
 Internet Explorer, Edge 외 Chrome, Firefox, Safari, Opera 등 다양한 브라우저를 정상 지원합니다.
+
+## 보안 이슈
